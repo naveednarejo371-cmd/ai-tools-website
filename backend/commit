@@ -1,0 +1,7 @@
+1. In your new repo, click "creating a new file"
+2. Create folder structure:
+   - Click "Create new file"
+   - Type: backend/server.js
+   - Paste the server.js code
+   - Click "Commit new file"
+3. Repeat for all files
